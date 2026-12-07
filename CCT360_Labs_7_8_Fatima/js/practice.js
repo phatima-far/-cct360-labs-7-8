@@ -30,7 +30,7 @@ show(`Age 30: ${ticketLabel(30)}`);
 show(`Age 70: ${ticketLabel(70)}`);
 
 // Task 3: Use an array and a for...of loop.
-const places = ["Library", "Cafe", "Bookstore", "Gym", "Student Centre"];
+const places = ["Library", "Student Centre", "Campus Cafe", "Bookstore", "Gym"];
 show(`Number of places: ${places.length}`);
 show(`Last place: ${places[places.length - 1]}`);
 for (const place of places) {
