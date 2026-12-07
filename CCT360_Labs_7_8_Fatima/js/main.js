@@ -2,7 +2,7 @@
 
 // Part B: Change the page heading.
 const pageTitle = document.querySelector("#pageTitle");
-pageTitle.textContent = "Campus Cafe Favourites";
+pageTitle.textContent = "What's on the Menu?";
 
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
